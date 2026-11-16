@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pyyaml
+pandas
+pyarrow
+boto3
+moto[server]
+pytest
+httpx
