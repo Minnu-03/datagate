@@ -1,0 +1,7 @@
+﻿product_id,product_name,category,price,stock,rating,launch_date
+P001,Wireless Earbuds,Electronics,49.99,120,4.5,2024-02-01
+P002,Yoga Mat,Sports,29.99,85,4.8,2024-03-10
+P003,Coffee Mug,Kitchen,12.99,200,4.2,2024-01-05
+P004,Desk Lamp,Office,34.99,60,4.6,2024-04-15
+P005,Notebook,Stationery,8.99,500,4.1,2024-02-20
+P006,Phone Stand,Electronics,19.99,150,4.3,2024-03-25

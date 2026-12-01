@@ -1,0 +1,2 @@
+VendorID,tpep_pickup_datetime,tpep_dropoff_datetime,passenger_count,trip_distance,RatecodeID,store_and_fwd_flag,PULocationID,DOLocationID,payment_type,fare_amount,extra,mta_tax,tip_amount,tolls_amount,improvement_surcharge,total_amount,congestion_surcharge,airport_fee
+1,2023-06-15 10:00:00,2023-06-15 10:30:00,1,5.2,1,N,190,200,1,15.0,0.5,0.5,2.0,0.0,0.3,18.3,2.5,0.0

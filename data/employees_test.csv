@@ -1,0 +1,6 @@
+﻿emp_id,name,department,salary,hire_date,active
+101,John Smith,Engineering,85000,2021-03-15,true
+102,Sara Lee,Marketing,72000,2020-07-22,true
+103,Mike Brown,Engineering,91000,2019-11-01,false
+104,Priya Nair,HR,65000,2022-01-10,true
+105,Tom Cruz,Marketing,78000,2023-05-30,true

@@ -1,0 +1,8 @@
+﻿student_id,name,age,grade,score,enrollment_date,status
+S001,Arjun Sharma,20,A,92.5,2023-08-01,active
+S002,Priya Patel,22,B,78.3,2023-08-01,active
+S003,Rahul Nair,21,A,88.0,2022-08-01,active
+S004,Sneha Reddy,23,C,65.5,2022-08-01,inactive
+S005,Karan Mehta,20,B,81.2,2023-08-01,active
+S006,Divya Iyer,22,A,95.0,2023-08-01,active
+S007,Amit Kumar,24,D,55.8,2021-08-01,inactive

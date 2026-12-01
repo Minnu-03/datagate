@@ -1,0 +1,123 @@
+dataset: yellow_taxi_trips
+version: 1
+
+file_rules:
+  allow_extra_columns: false
+  required_columns:
+    - VendorID
+    - tpep_pickup_datetime
+    - tpep_dropoff_datetime
+    - passenger_count
+    - trip_distance
+    - RatecodeID
+    - store_and_fwd_flag
+    - PULocationID
+    - DOLocationID
+    - payment_type
+    - fare_amount
+    - extra
+    - mta_tax
+    - tip_amount
+    - tolls_amount
+    - improvement_surcharge
+    - total_amount
+    - congestion_surcharge
+    - airport_fee
+
+columns:
+  VendorID:
+    type: integer
+    nullable: false
+    allowed_values: [1, 2]
+
+  tpep_pickup_datetime:
+    type: datetime
+    nullable: false
+
+  tpep_dropoff_datetime:
+    type: datetime
+    nullable: false
+
+  passenger_count:
+    type: integer
+    nullable: true
+    min: 0
+    max: 9
+
+  trip_distance:
+    type: float
+    nullable: false
+    min: 0
+    max: 200
+
+  RatecodeID:
+    type: integer
+    nullable: true
+    allowed_values: [1, 2, 3, 4, 5, 6, 99]
+
+  store_and_fwd_flag:
+    type: string
+    nullable: true
+    allowed_values: ["Y", "N"]
+
+  PULocationID:
+    type: integer
+    nullable: false
+    min: 1
+    max: 265
+
+  DOLocationID:
+    type: integer
+    nullable: false
+    min: 1
+    max: 265
+
+  payment_type:
+    type: integer
+    nullable: false
+    allowed_values: [0, 1, 2, 3, 4, 5, 6]
+
+  fare_amount:
+    type: float
+    nullable: false
+    min: 0
+    max: 500
+
+  extra:
+    type: float
+    nullable: false
+
+  mta_tax:
+    type: float
+    nullable: false
+
+  tip_amount:
+    type: float
+    nullable: false
+    min: 0
+
+  tolls_amount:
+    type: float
+    nullable: false
+    min: 0
+
+  improvement_surcharge:
+    type: float
+    nullable: false
+
+  total_amount:
+    type: float
+    nullable: false
+    min: 0
+
+  congestion_surcharge:
+    type: float
+    nullable: true
+
+  airport_fee:
+    type: float
+    nullable: true
+
+row_rules:
+  - name: dropoff_not_before_pickup
+    description: Dropoff time must not be earlier than pickup time
