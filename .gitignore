@@ -3,4 +3,3 @@ __pycache__/
 .pytest_cache/
 *.db
 .env/
-data/oversized_test.csv
