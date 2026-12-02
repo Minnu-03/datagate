@@ -222,14 +222,10 @@ pytest
 ## Future enhancements
 
 1. Read the S3 endpoint, bucket and credentials from environment variables, so the same code can run against real AWS S3 or MinIO.
-2. Add a Dockerfile and docker-compose.yml (API, UI and S3 in one command).
-3. Add GitHub Actions to run the tests on every push.
-4. Other databases. Move the audit log from SQLite to PostgreSQL, and load validated data into a warehouse or lakehouse such as PostgreSQL, Snowflake, BigQuery, Redshift, or Delta Lake / Apache Iceberg tables.
-5. Partitioned storage (for example validated/dt=2026-12-01/) and SQL queries over validated Parquet with DuckDB or Amazon Athena.
-More formats: JSON / NDJSON and Excel.
-6. Larger files: validate in chunks (PyArrow batches, Polars or DuckDB) instead of loading the whole file.
-7. Reprocessing: an endpoint to re-run validation on a raw file when the contract changes, and a way to resubmit corrected quarantine rows.
-8. Orchestration with Airflow or Prefect for scheduled ingestion and replays.
-9. Observability: metrics on reject rate per source and contract, and dashboards.
-10. Streaming with kafka: DataGate today works on whole files (batch). A streaming version would work on individual records or micro-batches.
-11. AI agent for quarantine triage: An agent that reads rejected rows and their `reject_reason`, groups the failures by pattern, and suggests the likely cause and fix, using DataGate's API (`/history`, `/quarantine`) as its tools. **Guardrail:** deterministic contract validation stays the source of truth. The agent only advises, a person approves every action, and it never writes directly to `raw/` or `validated/`.
+2. Add GitHub Actions to run the tests on every push.
+3. Partitioned storage (for example validated/dt=2026-12-01/) and SQL queries over validated Parquet with DuckDB or Amazon Athena. More formats: JSON / NDJSON and Excel.
+4. Larger files: validate in chunks (PyArrow batches, Polars or DuckDB) instead of loading the whole file.
+5. Reprocessing: an endpoint to re-run validation on a raw file when the contract changes, and a way to resubmit corrected quarantine rows.
+6. Orchestration with Airflow or Prefect for scheduled ingestion and replays.
+7. Streaming with kafka: DataGate today works on whole files (batch). A streaming version would work on individual records or micro-batches.
+8. AI agent for quarantine triage: An agent that reads rejected rows and their `reject_reason`, groups the failures by pattern, and suggests the likely cause and fix, using DataGate's API (`/history`, `/quarantine`) as its tools. **Guardrail:** deterministic contract validation stays the source of truth. The agent only advises, a person approves every action, and it never writes directly to `raw/` or `validated/`.
