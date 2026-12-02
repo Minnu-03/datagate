@@ -78,6 +78,10 @@ The screenshots below show DataGate validating the NYC Yellow Taxi trip data for
 
 *Every upload that produced rejected rows appears in the **Quarantine** list, with its filename, upload time, status, row counts and contract. Clicking a row loads that upload's rejected rows below it, and the filter box searches the rejection reasons. Each rejected row keeps all its original columns plus a `reject_reason` column explaining which rules it broke. The table shows up to 1,000 rows per file.*
 
+
+https://github.com/user-attachments/assets/88abe2aa-3d26-436f-8f83-efb181e298cf
+
+
 ---
 
 ## Architecture
