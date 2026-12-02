@@ -304,6 +304,13 @@ The API creates the `datagate-raw` bucket and the SQLite database (`datagate.db`
 4. Scroll to **Quarantine**, click the row, and see the two rejected rows with their reasons.
 5. Type `email` into the filter box to see only the rows rejected for a missing email.
 
+<img width="937" height="863" alt="Screenshot 2026-12-02 121541" src="https://github.com/user-attachments/assets/bc0f1792-0e54-4724-b639-fce074dde3b2" />
+
+<img width="852" height="857" alt="Screenshot 2026-12-02 121615" src="https://github.com/user-attachments/assets/a59b4bb8-437e-4e3b-aa3a-f9a539792661" />
+
+<img width="997" height="547" alt="Screenshot 2026-12-02 123232" src="https://github.com/user-attachments/assets/27fd4484-d5ab-43f7-8eda-0a34624bb734" />
+
+<img width="676" height="850" alt="Screenshot 2026-12-02 121646" src="https://github.com/user-attachments/assets/97477a9b-608b-4020-b424-13b13b2d18f8" />
 
 
 ---
